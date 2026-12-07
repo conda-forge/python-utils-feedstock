@@ -1,5 +1,5 @@
 {% set name = "python-utils" %}
-{% set version = "4.2.2" %}
+{% set version = "5.0.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 6c51c46e600c67ad5f16c4205ba875ced4372e560561c5aa3cf52ff1d4657471
+  sha256: 0f1df037abb0683609242c621e9d9fcfe9dd65d96f52e4c2db473c90788a44cb
 
 build:
   noarch: python
